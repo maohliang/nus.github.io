@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Maohan Liang received the PhD and MSc degrees in Traffic Information Engineering and Control from Wuhan University of Technology, China. From 2021 to 2023, he was a Visiting Student at Nanyang Technological University. He is currently a Professor(Specially Appointed) at Wuhan University of Technology. His research interests include deep learning, traffic big data mining, Internet of Things (IoT), and Intelligent Transportation Systems. He has published more than 20 refereed papers in these areas. In the following some relevant metrics overview (last update 2026-04-12): Google Scholar h-index is 23 with 1,907 citations.
+Maohan Liang received the PhD and MSc degrees in Traffic Information Engineering and Control from Wuhan University of Technology, China. From 2021 to 2023, he was a Visiting Student at Nanyang Technological University. He is currently a Professor (Specially Appointed) at Wuhan University of Technology. His research interests include deep learning, traffic big data mining, Internet of Things (IoT), and Intelligent Transportation Systems. He has published more than 20 refereed papers in these areas. For current citation metrics and the complete publication record, please visit [Google Scholar](https://scholar.google.com/citations?user=qX2QLZ0AAAAJ).
 
 Latest News
 ------
@@ -55,7 +55,7 @@ We are thrilled to announce that our recent paper, "Deep Learning Empowered Vess
 Call for papers
 ------
 
-**International Journal of Digital Earth--Call for papers**
+**International Journal of Digital Earth — Call for papers**
 
 Multi-Source Earth Observation and GeoAI for Maritime Situational Awareness
 
@@ -64,7 +64,7 @@ Multi-Source Earth Observation and GeoAI for Maritime Situational Awareness
 Submission Deadline: 31 July 2027
 
 
-**Drones--Call for papers**
+**Drones — Call for papers (Closed)**
 
 Intelligent Cooperative Control and Application of Unmanned Surface/Underwater Vehicles
 
@@ -74,7 +74,7 @@ Submission Deadline: 30 September 2026
 
 
 
-**CMES-Computer Modeling in Engineering & Sciences--Call for papers**
+**CMES-Computer Modeling in Engineering & Sciences — Call for papers**
 
 Theories, Methods, and Applications of Maritime Traffic Data Mining
 
@@ -84,7 +84,7 @@ Submission Deadline: 28 February 2027
 
 
 
-**Journal of Marine Science and Engineering**
+**Journal of Marine Science and Engineering — Call for papers (Closed)**
 
 Emerging Computational Methods in Intelligent Marine Vehicles
 
@@ -94,7 +94,7 @@ Submission Deadline: 20 August 2025
 
 
 
-**Transportation Research Part D: Transport and Environment**
+**Transportation Research Part D: Transport and Environment — Call for papers (Closed)**
 
 Machine Learning for Sustainable Maritime Transportation: Empirical Insights and Policy Implications
 
@@ -103,7 +103,7 @@ Machine Learning for Sustainable Maritime Transportation: Empirical Insights and
 Submission Deadline: 28 Oct 2025
 
 
-**Frontiers in Marine Science--Call for papers (Extension)**
+**Frontiers in Marine Science — Call for papers (Closed)**
 
 Emerging Computational Intelligence Techniques to Address Challenges in Oceanic Computing
 
@@ -121,13 +121,13 @@ Internet of Things-Aided Intelligent Transport Systems: Sensors, Methods, and Ap
 Submission Deadline: 30th December 2024
 
 
-**Information--Call for papers**
+**Information — Call for papers (Closed)**
 
 Deep Learning Approach for Time Series Forecasting 
 
 [Information](https://www.mdpi.com/journal/information/special_issues/4T883HR79T#editors ), Impact Factor: 2.4
  
-Submission Deadline: 31th December 2024
+Submission Deadline: 31 December 2024
 
 For more info
 ------
