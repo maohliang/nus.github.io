@@ -7,10 +7,15 @@ redirect_from:
   - /about.html
 ---
 
-Maohan Liang received the PhD and MSc degrees in Traffic Information Engineering and Control from Wuhan University of Technology, China. From 2021 to 2023, he was a Visiting Student at Nanyang Technological University. He is currently a Professor (Specially Appointed) at Wuhan University of Technology. His research interests include deep learning, traffic big data mining, Internet of Things (IoT), and Intelligent Transportation Systems. He has published more than 20 refereed papers in these areas. For current citation metrics and the complete publication record, please visit [Google Scholar](https://scholar.google.com/citations?user=qX2QLZ0AAAAJ).
+Maohan Liang received the PhD and MSc degrees in Traffic Information Engineering and Control from Wuhan University of Technology, China. From 2021 to 2023, he was a Visiting Student at Nanyang Technological University. He is currently a Professor (Specially Appointed) at Wuhan University of Technology. His research interests include deep learning, traffic big data mining, Internet of Things (IoT), and Intelligent Transportation Systems. For current citation metrics and the complete publication record, please visit [Google Scholar](https://scholar.google.com/citations?user=qX2QLZ0AAAAJ).
 
 Latest News
 ------
+
+**Invitation to Join the Editorial Board of Ocean Engineering**
+
+I am pleased to share that I have been invited to join the Editorial Board of [Ocean Engineering](https://www.sciencedirect.com/journal/ocean-engineering). I would like to thank the editorial team for their trust and recognition.
+
 
 **World's Top 2% Scientists**
 
@@ -54,6 +59,13 @@ We are thrilled to announce that our recent paper, "Deep Learning Empowered Vess
 
 Call for papers
 ------
+
+**Ocean Engineering — Call for papers**
+
+AI-powered Perception, Decision and Control of Intelligent Marine Vehicles
+
+[Ocean Engineering — Special issue and submission details](https://www.sciencedirect.com/special-issue/339966/ai-powered-perception-decision-and-control-of-intelligent-marine-vehicles)
+
 
 **International Journal of Digital Earth — Call for papers**
 
