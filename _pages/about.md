@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Maohan Liang received the PhD and MSc degrees in Traffic Information Engineering and Control from Wuhan University of Technology, China. From 2021 to 2023, he was a Visiting Student at Nanyang Technological University. He is currently a Professor (Specially Appointed) at Wuhan University of Technology. His research interests include deep learning, traffic big data mining, Internet of Things (IoT), and Intelligent Transportation Systems. For current citation metrics and the complete publication record, please visit [Google Scholar](https://scholar.google.com/citations?user=qX2QLZ0AAAAJ).
+Maohan Liang received the PhD and MSc degrees in Traffic Information Engineering and Control from Wuhan University of Technology, China. From 2021 to 2023, he was a Visiting Student at Nanyang Technological University. He is currently a Professor (Specially Appointed) at Wuhan University of Technology. His research interests include deep learning, traffic big data mining, Internet of Things (IoT), and Intelligent Transportation Systems. For current citation metrics and the complete publication record, please visit [Google Scholar](https://scholar.google.com/citations?user=qX2QLZ0AAAAJ). For more information, please visit my [Chinese Homepage](http://sn.whut.edu.cn/szdw/jsml/202603/t20260323_1391565.shtml).
 
 Latest News
 ------
